@@ -44,8 +44,19 @@ relatedIds: [
   "mbot-adventures"
 ]
 imageLogoLight: ./mBot-Tug-of-War-Logo.png
+imageTeam: ./Team-Afro.png
 
 ---
+import { Image } from "astro:assets";
+import Photo from '/src/components/astro/Photo.astro';
+import Logo from '/src/components/astro/Logo.astro';
+import Gallery from '/src/components/astro/Gallery.astro';
+import Clip from '/src/components/astro/Clip.astro';
+ 
+import Team-Afro from './Team-Afro.png';
+import mBotMega from './mBotMega.webp';
+import PythonLogo from './PythonLogo.png';
+
 
 ## Team Members
 <Photo src={Team-Afro.src} caption="David Jones, Rashun McLaurin, Caleb Polk"/>
@@ -57,9 +68,9 @@ imageLogoLight: ./mBot-Tug-of-War-Logo.png
 3. Class Workshops – [October 29th, November 3rd, November 10th], 2026, GGC - promote IT field to non-IT college students
 
 ## Technology
-<Logo src= {mBotLogo.png} alt="mBlock Website Logo" link="https://mblock.cc/"/>
-<Logo src= {mBotMega.webp} alt="mBot Mega" link="https://support.makeblock.com/hc/en-us/articles/12990004739991-A-Beginner-s-Guide-to-mBot-Mega"/>
-<Logo src= {PythonLogo.png} alt="Python Website Logo" link="https://www.python.org/"/>
+<Logo src= {mBotLogo.src} alt="mBlock Website Logo" link="https://mblock.cc/"/>
+<Logo src= {mBotMega.src} alt="mBot Mega" link="https://support.makeblock.com/hc/en-us/articles/12990004739991-A-Beginner-s-Guide-to-mBot-Mega"/>
+<Logo src= {PythonLogo.src} alt="Python Website Logo" link="https://www.python.org/"/>
 
 ## Project Setup & Installation
 Link to our game hosted on vercel: https://mbot-tug-of-war.vercel.app/
