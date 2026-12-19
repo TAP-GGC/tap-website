@@ -1,0 +1,92 @@
+---
+shortTitle: Coding Mayhem
+title: mBot Tug-of-War
+id: coding-mayhem
+desc : Tug-of-War type game using mBots to teach basic Python programming ideas, including variables, conditionals, loops, functions, Booleans.
+github: https://github.com/TAP-GGC/mBot-Tug-of-War
+students: [
+  "rahsun-mclaurin",
+  "caleb-polk",
+  "david-jones"
+]
+awards: [
+  sigcite-2026-poster-award
+]
+instructors: [
+  "cindy-robertson",
+  "anca-doloc-mihu"
+] 
+techs: [
+  "raspberry-pi",
+  "mbot mega",
+  "mblock", 
+  "python"
+]
+events: [
+  "super saturday series",
+  "ccsc",
+  "classroom workshop",
+  "create",
+  "tap-expo-fall26",
+  "SIGCITE"
+]
+semester: fall
+year: 2026
+levels: [
+  "k-12"
+] 
+difficulty: [
+  "beginner"
+] 
+durationMins: [
+  90
+]
+publishedDate: 2026-12-17
+relatedIds: [
+  "code-nator",
+  "mbot-adventures"
+]
+imageLogoLight: ./mBot-Tug-of-War-Logo.png
+imageTeam: ./Team-Afro.jpg
+
+---
+
+import { Image } from "astro:assets";
+import Photo from '/src/components/astro/Photo.astro';
+import Logo from '/src/components/astro/Logo.astro';
+import Gallery from '/src/components/astro/Gallery.astro';
+import Clip from '/src/components/astro/Clip.astro';
+ 
+import TeamAfro from './Team-Afro.jpg';
+import mBotMega from './mBotMega.webp';
+import mBotLogo from './mBotLogo.png';
+import PythonLogo from './PythonLogo.png';
+import CCSCAward from './CCSC-Award.png';
+import SIGCITEAward from './SIGCITE-Award.png';
+
+
+## Team Members
+<Photo src={TeamAfro.src} caption="David Jones, Rashun McLaurin, Caleb Polk"/>
+<br />
+
+## Awards
+<Photo src={SIGCITEAward.src} caption="Best Poster Award"/>
+<Photo src={CCSCAward.src} caption="Third Place, Undergraduate Research Competition"/>
+<br />
+
+
+
+## Outreach activites
+1. Tap Expo, Oct 8, 2026, GGC – To promote IT field and the TAP program to college students.
+2. Super Saturday Series (S3), Oct 17, 2026, GGC – middle school students to promote IT and STEM career.
+3. Class Workshops – [October 29th, November 3rd, November 10th], 2026, GGC - promote IT field to non-IT college students
+
+## Technology
+<Logo src= {mBotLogo.src} alt="mBlock Website Logo" link="https://mblock.cc/"/>
+<Logo src= {mBotMega.src} alt="mBot Mega" link="https://support.makeblock.com/hc/en-us/articles/12990004739991-A-Beginner-s-Guide-to-mBot-Mega"/>
+<Logo src= {PythonLogo.src} alt="Python Website Logo" link="https://www.python.org/"/>
+
+## Project Setup & Installation
+Link to our game hosted on vercel: https://mbot-tug-of-war.vercel.app/
+
+Requirements: Node.js, preferably two Ps4 Controllers, mBot Mega 
